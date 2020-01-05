@@ -1,4 +1,5 @@
-This class represents a directional weighted graph. The interface of this class has a road-system or communication network in mind - and should support a large number of nodes (over 100,000).
+This class represents a directional weighted graph. 
+The interface of this class has a road-system or communication network in mind - and should support a large number of nodes (over 100,000).
  
 `public node_data getNode(int key)` - return the node_data by the node_id
 	
@@ -8,11 +9,13 @@ This class represents a directional weighted graph. The interface of this class 
 
 `public void connect(int src, int dest, double w)`- Connect an edge with weight w between node src to node dest.
 	
-`public Collection<node_data> getV()` - This method return a pointer (shallow copy) for the collection representing all the nodes in the graph. 
+`public Collection<node_data> getV()` - This method return a pointer (shallow copy) for the collection 
+representing all the nodes in the graph. 
 	
-`public Collection<edge_data> getE(int node_id)` - This method return a pointer (shallow copy) for the collection representing all the edges getting out of the given node (all the edges starting (source) at the given node).
+`public Collection<edge_data> getE(int node_id)` - This method return a pointer (shallow copy) for the collection
+ representing all the edges getting out of the given node (all the edges starting (source) at the given node).
 
-`public node_data removeNode(int key)` - Delete the node (with the given ID) from the graph -and removes all edges which starts or ends at this node.This method should run in O(n), |V|=n, as all the edges should be removed.
+`public node_data removeNode(int key)` - Delete the node (with the given ID) from the graph -and removes all edges which starts or ends at this node.
 
 `public edge_data removeEdge(int src, int dest)`- Delete the edge from the graph,
 	
