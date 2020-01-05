@@ -1,6 +1,7 @@
 This class represents a directional weighted graph. 
 The interface of this class has a road-system or communication network in mind - and should support a large number of nodes (over 100,000).
-HashMap:
+
+# HashMap:
 a data structure that will allow to perform acts on the graph at O(1), so a hasp map was the ideal option, because each node has a unique key. The hasp map contains all the nodes in the graph as values, And their keys are the hasp map keys.
 
 ## Methods:
