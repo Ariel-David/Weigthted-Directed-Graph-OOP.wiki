@@ -12,6 +12,6 @@ Parameters:
 
 3.`public void drawGraph()`- the main pain function, calls all the ‘mini paint’ methods in order to paint the whole graph.
 
-4. `public Graph_Algo getAlgoGraph()` - returns this Graph_GUI graph_algo.
+4.`public Graph_Algo getAlgoGraph()` - returns this Graph_GUI graph_algo.
 
-5.public graph getGraph() - return this Graph_GUI graph.
+5.`public graph getGraph()` - return this Graph_GUI graph.
