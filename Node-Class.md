@@ -1,5 +1,9 @@
 This class represents the set of operations applicable on a 
 node (vertex) in a (directional) weighted graph.
+HashMap:
+The data structure that allow to perform acts on the graph at O(1), so a hasp map was the ideal option, because each node has a unique key.
+
+The hash map contains all the edges that goes out from a specific node as values and the keys are the destination node's key.
 
 # Methods:
 `public int getKey()` - Return the key (id) associated with this node.
