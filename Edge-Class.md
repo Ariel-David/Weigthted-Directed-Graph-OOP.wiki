@@ -1,6 +1,7 @@
 This class represents the set of operations applicable on a 
 directional edge(src,dest) in a (directional) weighted graph.
 
+## Methods:
 `public int getSrc()` -   The id of the source node of this edge.
 
 `public int getDest()` - The id of the destination node of this edge
